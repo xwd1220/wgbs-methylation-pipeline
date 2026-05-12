@@ -1,0 +1,4 @@
+interface:
+  display_name: "WGBS Methylation Pipeline"
+  short_description: "Docker WGBS methylation workflow"
+  default_prompt: "Analyze the workspace with the WGBS methylation pipeline. Detect paired FASTQ and reference genome inputs, scaffold the Docker workflow, run QC, trimming, alignment, deduplication, methylation extraction, and final reports, then explain the results clearly."
